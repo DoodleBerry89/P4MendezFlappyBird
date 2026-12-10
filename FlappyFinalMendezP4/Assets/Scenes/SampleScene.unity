@@ -1461,6 +1461,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2131227706}
   - component: {fileID: 2131227707}
+  - component: {fileID: 2131227708}
   m_Layer: 0
   m_Name: GameController
   m_TagString: Untagged
@@ -1496,8 +1497,26 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   gameOverText: {fileID: 7952715}
+  scoreText: {fileID: 672769636}
   gameOver: 0
   scrollSpeed: -1.5
+--- !u!114 &2131227708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2131227705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56a29ffe6b3b0a04e9aec1657ff87947, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  columnPoolSize: 5
+  columnPrefab: {fileID: 1196259844634325072, guid: d120fc6059231c2489c2368b63627f4c, type: 3}
+  spawnRate: 4
+  ColumnMin: -1
+  ColumnMax: 3.5
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
